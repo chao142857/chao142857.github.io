@@ -1,9 +1,9 @@
 - title: "nSGS — Neural Success-Guided Sampling"
-  description: "nSGS develops neural task sampling for PPO-based Go2–Piper whole-body control, using student feedback to adapt training distributions across task configurations. On a 1.05M-configuration reach benchmark, it achieved 95.9–98.5% terminal task coverage across three seeds, outperforming per-configuration tabular sampling. Ongoing work explores generalization to more complex manipulation tasks."
-  tech: "PPO · Adaptive Task Sampling · Whole-Body Control"
+  description: "nSGS uses an online neural ensemble to estimate the current policy’s success on unseen task configurations and guide PPO curricula. In simulation on 13 terrain families with ANYmal-D, nSGS achieved 75.20% mean success (±1.91 percentage points SD across four paired seeds) on 2,080 held-out routes after 5,000 PPO updates, 11.9 percentage points above the strongest non-neural baseline. At 2,000 updates, it already exceeded the final success rates of all evaluated non-neural baselines. The preview shows an earlier Go2–Piper goal-reaching experiment."
+  tech: "PPO · Curriculum Learning · Quadruped Navigation"
   image: /images/projects/nsgs-simulation.gif
   still: /images/projects/nsgs-simulation.png
-  preview_note: "Go2–Piper simulation preview · Original speed"
+  preview_note: "Earlier Go2–Piper goal-reaching simulation · Original speed"
   alt: "Simulated Go2 quadrupeds with Piper arms reaching toward targets"
   width: 480
   height: 300
