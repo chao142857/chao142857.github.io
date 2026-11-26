@@ -20,7 +20,7 @@ I study how robots learn adaptable, generalizable skills — from adaptive train
 {% for project in site.data.projects %}
 <article class="paper-box" id="project-{{ forloop.index }}">
   <figure class="paper-box-image">
-    <picture class="project-animation">
+    <picture class="project-animation"{% if project.preview_aspect_ratio %} style="aspect-ratio: {{ project.preview_aspect_ratio }};"{% endif %}>
       <source media="(prefers-reduced-motion: reduce)" srcset="{{ project.still | relative_url }}">
       <img src="{{ project.image | relative_url }}" alt="{{ project.alt }}" width="480" height="300" loading="lazy" title="{{ project.preview_note }}">
     </picture>
@@ -29,7 +29,7 @@ I study how robots learn adaptable, generalizable skills — from adaptive train
     <h3>{{ project.title }}</h3>
     <p>{{ project.description }}</p>
     <p class="project-tech">{{ project.tech }}</p>
-    <p class="project-links"><a href="{{ project.github }}">GitHub <span aria-hidden="true">↗</span></a><a href="{{ project.video | relative_url }}">Video <span aria-hidden="true">↗</span></a></p>
+    <p class="project-links"><a href="{{ project.github }}">GitHub <span aria-hidden="true">↗</span></a><a href="{{ project.video | relative_url }}">{{ project.video_label | default: 'Video' }} <span aria-hidden="true">↗</span></a></p>
   </div>
 </article>
 {% endfor %}

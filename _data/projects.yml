@@ -1,13 +1,15 @@
 - title: "nSGS — Neural Success-Guided Sampling"
-  description: "nSGS uses an online neural ensemble to estimate the current policy’s success on unseen task configurations and guide PPO curricula. In simulation on 13 terrain families with ANYmal-D, nSGS achieved 75.20% mean success (±1.91 percentage points SD across four paired seeds) on 2,080 held-out routes after 5,000 PPO updates, 11.9 percentage points above the strongest non-neural baseline. At 2,000 updates, it already exceeded the final success rates of all evaluated non-neural baselines. The preview shows an earlier Go2–Piper goal-reaching experiment."
+  description: "nSGS uses an online neural ensemble to estimate the current policy’s success on unseen task configurations and guide PPO curricula. In simulation on 13 terrain families with ANYmal-D, nSGS achieved 75.20% mean success (±1.91 percentage points SD across four paired seeds) on 2,080 held-out routes after 5,000 PPO updates, 11.9 percentage points above the strongest non-neural baseline. At 2,000 updates, it already exceeded the final success rates of all evaluated non-neural baselines."
   tech: "PPO · Curriculum Learning · Quadruped Navigation"
-  image: /images/projects/nsgs-simulation.gif
-  still: /images/projects/nsgs-simulation.png
-  preview_note: "Earlier Go2–Piper goal-reaching simulation · Original speed"
-  alt: "Simulated Go2 quadrupeds with Piper arms reaching toward targets"
-  width: 480
-  height: 300
+  image: /images/projects/nsgs-navigation.gif
+  still: /images/projects/nsgs-navigation.png
+  preview_note: "Quadruped navigation simulation · Original speed"
+  alt: "A simulated quadruped navigating gaps, beams, stairs, and raised platforms"
+  width: 318
+  height: 240
+  preview_aspect_ratio: "53 / 40"
   video: /assets/video/legged-simulation.mp4
+  video_label: "Go2–Piper video"
   github: https://github.com/chao142857/nsgs
 - title: "π0.5 × RealMan — Real-World Robot Manipulation"
   description: "Fine-tuned π0.5 on 50 teleoperated demonstrations and deployed it on a real RealMan robot for banana pick-and-place. Compared fine-tuning strategies: action-expert-only fine-tuning achieved 9/10 successful onsite pilot trials, while LoRA fine-tuning achieved 0/8."
